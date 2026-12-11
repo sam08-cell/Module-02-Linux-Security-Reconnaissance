@@ -1,0 +1,31 @@
+MODULE 02 – BURP SUITE PRACTICAL
+================================
+
+Tool: Burp Suite Community Edition
+
+Target:
+http://127.0.0.1:8000
+
+Activities performed:
+
+1. Configured Burp Suite proxy.
+2. Opened the local test application through the
+   Burp-integrated browser.
+3. Inspected HTTP History.
+4. Observed GET requests to the local server.
+5. Observed HTTP 200 OK responses.
+6. Inspected Active-Recon and Passive-Recon paths.
+7. Used Repeater to manually send HTTP requests.
+8. Inspected HTTP request headers and server responses.
+
+Observation:
+The local application responded successfully to
+the inspected HTTP requests.
+
+Result:
+HTTP traffic interception and manual request
+inspection were demonstrated successfully.
+
+Note:
+This document records the practical observations.
+It is not an exported Burp Suite project or session.
