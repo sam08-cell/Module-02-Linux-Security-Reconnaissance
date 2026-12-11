@@ -1,0 +1,58 @@
+MODULE 02 – LINUX FUNDAMENTALS
+================================
+
+1. FILE SYSTEM NAVIGATION
+
+pwd       - Display current working directory
+ls        - List files and directories
+ls -lah   - Display detailed file information
+cd        - Change directory
+cd ..     - Move to parent directory
+tree      - Display directory structure
+
+2. FILE AND DIRECTORY MANAGEMENT
+
+mkdir foldername    - Create directory
+touch file.txt      - Create empty file
+cp file1 file2      - Copy file
+mv file1 file2      - Move or rename file
+rm file.txt         - Delete file
+cat file.txt        - Display file contents
+
+3. FILE PERMISSIONS
+
+Linux permissions:
+r = Read
+w = Write
+x = Execute
+
+chmod 755 filename - Change permissions
+chmod 644 filename - Set read/write permissions
+ls -l              - View file permissions
+
+4. USERS AND GROUPS
+
+whoami  - Display current user
+id      - Display user and group IDs
+groups  - Display group memberships
+passwd  - Change password
+
+5. PROCESS MANAGEMENT
+
+ps aux  - Display running processes
+top     - Monitor system processes
+kill    - Terminate a process
+pgrep   - Find process IDs
+
+6. SYSTEM SECURITY
+
+- Use strong passwords.
+- Apply least privilege.
+- Avoid unnecessary root access.
+- Review file permissions.
+- Monitor running processes.
+
+7. CONCLUSION
+
+Linux fundamentals are essential for cybersecurity,
+system administration and reconnaissance activities.

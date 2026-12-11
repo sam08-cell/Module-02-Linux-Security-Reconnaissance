@@ -1,0 +1,30 @@
+MODULE 02 – LINUX BACKUP PRACTICAL
+==================================
+
+OBJECTIVE:
+To understand Linux file backup and verification.
+
+TOOLS:
+Kali Linux, Terminal, cp, mkdir, sha256sum.
+
+PROCEDURE:
+
+1. Navigate to Linux-Fundamentals directory.
+2. Create a backup directory using mkdir.
+3. Copy notes.txt using the cp command.
+4. Verify original and backup using SHA-256 hashes.
+
+COMMANDS USED:
+
+mkdir -p backup
+cp -v notes.txt backup/notes.txt
+sha256sum notes.txt backup/notes.txt
+
+RESULT:
+The backup directory was created successfully.
+The notes file was copied.
+SHA-256 hashes were compared to verify file integrity.
+
+CONCLUSION:
+Linux backup and file integrity verification
+were demonstrated successfully.
