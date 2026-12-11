@@ -1,0 +1,19 @@
+
+; <<>> DiG 9.20.23-1-Debian <<>> google.com A
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 55115
+;; flags: qr rd ad; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+;; WARNING: recursion requested but not available
+
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		0	IN	A	142.250.207.174
+
+;; Query time: 3 msec
+;; SERVER: 172.24.48.1#53(172.24.48.1) (UDP)
+;; WHEN: Fri Dec 11 12:51:29 IST 2026
+;; MSG SIZE  rcvd: 54
+
